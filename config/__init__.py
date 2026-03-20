@@ -1,0 +1,1 @@
+# SysBot configuration package

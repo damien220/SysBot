@@ -1,0 +1,28 @@
+# SysBot - Phase 1 + Phase 2 + Phase 3 Dependencies
+# Install from local wheels where available:
+#   pip install dependencies/mcp_server-1.0.0-py3-none-any.whl
+#   pip install dependencies/logger_pkg-0.1.0-py3-none-any.whl
+#   pip install dependencies/cache_manager-0.1.0-py3-none-any.whl
+#   pip install dependencies/error_exception_handler-0.1.0-py3-none-any.whl
+#   pip install dependencies/db_accessor-0.1.0-py3-none-any.whl
+
+# Core (Phase 1)
+mcp-server==1.0.0
+psutil>=5.9.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# External tools (Phase 1)
+logger-pkg>=0.1.0
+cache-manager>=0.1.0
+error-exception-handler>=0.1.0
+
+# Phase 2
+db-accessor>=0.1.0
+schedule>=1.2.0
+
+# Phase 3
+fastapi>=0.100.0
+uvicorn>=0.20.0
+streamlit>=1.30.0
+paramiko>=3.0.0

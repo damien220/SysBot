@@ -1,0 +1,595 @@
+2026-03-19 18:57:07 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 18:57:07 | INFO     | config | Configuration initialization complete
+2026-03-19 18:57:07 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 18:57:07 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': []}
+2026-03-19 18:57:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: test_session_001 | Query: What is the current CPU usage?
+2026-03-19 18:57:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:57:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:57:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the current CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:57:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_001', 'user_id': 'test_user', 'query': 'What is the current CPU usage?.... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:57:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_001
+2026-03-19 18:59:44 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 18:59:44 | INFO     | config | Configuration initialization complete
+2026-03-19 18:59:44 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 18:59:44 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['cpu_monitor']}
+2026-03-19 18:59:44 | INFO     | requests | USER_REQUEST | User: test_user | Session: test_session_001 | Query: What is the current CPU usage?
+2026-03-19 18:59:44 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:59:44 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:59:44 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the current CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:59:44 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_001', 'user_id': 'test_user', 'query': 'What is the current CPU usage?.... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 18:59:44 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_001
+2026-03-19 19:10:58 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:10:58 | INFO     | config | Configuration initialization complete
+2026-03-19 19:10:58 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:10:58 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'memory_monitor', 'service_monitor', 'system_summary']}
+2026-03-19 19:10:58 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_001 | Query: What is the CPU usage?
+2026-03-19 19:10:58 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: sys_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 7)
+2026-03-19 19:10:58 | ERROR    | dispatcher | Creating error response | Session: sys_001 | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 7)
+2026-03-19 19:11:49 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:11:49 | INFO     | config | Configuration initialization complete
+2026-03-19 19:11:49 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:11:49 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'memory_monitor', 'service_monitor', 'system_summary']}
+2026-03-19 19:11:49 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_001 | Query: What is the CPU usage?
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_001', 'user_id': 'test_user', 'query': 'What is the CPU usage?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_001
+2026-03-19 19:11:49 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_002 | Query: Show me memory stats
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_002', 'user_id': 'test_user', 'query': 'Show me memory stats...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_002
+2026-03-19 19:11:49 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_003 | Query: Is nginx running?
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_003', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_003
+2026-03-19 19:11:49 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_004 | Query: System health summary
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_004 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: System health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_004', 'user_id': 'test_user', 'query': 'System health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_004
+2026-03-19 19:11:49 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_005 | Query: Check alerts
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_005 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_005', 'user_id': 'test_user', 'query': 'Check alerts...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:11:49 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_005
+2026-03-19 19:27:50 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:27:50 | INFO     | config | Configuration initialization complete
+2026-03-19 19:27:50 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:27:50 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:27:50 | INFO     | sysbot.dispatcher | SysBotDispatcher initialised with 8 keyword routes
+2026-03-19 19:29:15 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:29:15 | INFO     | config | Configuration initialization complete
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:29:15 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:29:15 | INFO     | sysbot.dispatcher | SysBotDispatcher initialised with 8 keyword routes
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_100 | Query: What is the cpu usage right now?
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_100 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the cpu usage right now? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_100', 'user_id': 'test_user', 'query': 'What is the cpu usage right now?...... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['cpu_monitor'] | Session: sys_test_100
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: cpu_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_100'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'cpu_monitor'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.cpu_monitor | Executing cpu_monitor (detailed=False, top_n=5)
+2026-03-19 19:29:15 | INFO     | sysbot.tools.cpu_monitor | CPU monitor result: status=normal
+2026-03-19 19:29:15 | INFO     | tool.cpu_monitor | TOOL_EXECUTION | Tool: cpu_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'top_n': 5} | Time: 0.502s | Result: {'cpu_percent': 2.5, 'cpu_count': 16, 'top_processes': [{'pid': 1, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 21, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 27, 'name': 'sh', 'cpu_percent': 0.0}, {'pi...
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_100 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_100 | Tools: 1 | Time: 0.508s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_101 | Query: Show me memory stats with details
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_101 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats with details | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_101', 'user_id': 'test_user', 'query': 'Show me memory stats with details..... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['memory_monitor'] | Session: sys_test_101
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: memory_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_101'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': True, 'include_swap': True, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'memory_monitor'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.memory_monitor | Executing memory_monitor (detailed=True, include_swap=True, top_n=5)
+2026-03-19 19:29:15 | INFO     | sysbot.tools.memory_monitor | Memory monitor result: status=normal
+2026-03-19 19:29:15 | INFO     | tool.memory_monitor | TOOL_EXECUTION | Tool: memory_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': True, 'include_swap': True, 'top_n': 5} | Time: 0.002s | Result: {'ram': {'total_gb': 7.61, 'used_gb': 5.4, 'available_gb': 2.21, 'percent': 71.0}, 'status': 'normal', 'swap': {'total_gb': 2.0, 'used_gb': 0.0, 'percent': 0.0}, 'top_processes': [{'pid': 17471, 'name...
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_101 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_101 | Tools: 1 | Time: 0.005s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_102 | Query: Check disk usage on all partitions
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_102 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check disk usage on all partitions | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_102', 'user_id': 'test_user', 'query': 'Check disk usage on all partitions.... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['disk_monitor'] | Session: sys_test_102
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: disk_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_102'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'all_partitions': True, 'include_io': True} | Context: {'user_id': 'test_user', 'tool': 'disk_monitor'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.disk_monitor | Executing disk_monitor (path=/, all_partitions=True, include_io=True)
+2026-03-19 19:29:15 | INFO     | sysbot.tools.disk_monitor | Disk monitor result: 3.0% used
+2026-03-19 19:29:15 | INFO     | tool.disk_monitor | TOOL_EXECUTION | Tool: disk_monitor | User: test_user | Status: SUCCESS | Args: {'all_partitions': True, 'include_io': True} | Time: 0.001s | Result: {'usage': {'path': '/', 'total_gb': 1006.85, 'used_gb': 29.07, 'free_gb': 926.57, 'percent': 3.0}, 'partitions': [{'device': '/dev/sde', 'mountpoint': '/vscode', 'fstype': 'ext4', 'total_gb': 1006.85,...
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_102 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_102 | Tools: 1 | Time: 0.003s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_103 | Query: Show network bandwidth
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_103 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show network bandwidth | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_103', 'user_id': 'test_user', 'query': 'Show network bandwidth...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['network_monitor'] | Session: sys_test_103
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: network_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_103'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'include_connections': False} | Context: {'user_id': 'test_user', 'tool': 'network_monitor'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.network_monitor | Executing network_monitor (detailed=False, include_connections=False)
+2026-03-19 19:29:15 | INFO     | sysbot.tools.network_monitor | Network monitor: sent=167.4MB, recv=316.1MB
+2026-03-19 19:29:15 | INFO     | tool.network_monitor | TOOL_EXECUTION | Tool: network_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'include_connections': False} | Time: 0.001s | Result: {'io': {'bytes_sent': 175504865, 'bytes_recv': 331442242, 'packets_sent': 261707, 'packets_recv': 300164, 'sent_mb': 167.4, 'recv_mb': 316.1, 'errin': 0, 'errout': 0, 'dropin': 0, 'dropout': 0}}
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_103 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_103 | Tools: 1 | Time: 0.003s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_104 | Query: Is nginx running?
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_104 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_104', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['service_monitor'] | Session: sys_test_104
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: service_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_104'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'service_name': 'nginx'} | Context: {'user_id': 'test_user', 'tool': 'service_monitor'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.service_monitor | Executing service_monitor (service_name=nginx, check_all=False)
+2026-03-19 19:29:15 | INFO     | sysbot.tools.service_monitor | Service monitor result: {'running': 0, 'stopped': 0, 'not_found': 1}
+2026-03-19 19:29:15 | INFO     | tool.service_monitor | TOOL_EXECUTION | Tool: service_monitor | User: test_user | Status: SUCCESS | Args: {'service_name': 'nginx'} | Time: 0.002s | Result: {'services': [{'name': 'nginx', 'status': 'not_found', 'pid': None, 'uptime_seconds': 0, 'memory_mb': 0.0, 'cpu_percent': 0.0}], 'summary': {'running': 0, 'stopped': 0, 'not_found': 1}}
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_104 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_104 | Tools: 1 | Time: 0.004s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_105 | Query: Show CPU trend over last hour
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_105 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show CPU trend over last hour | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_105', 'user_id': 'test_user', 'query': 'Show CPU trend over last hour...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['trend_analysis'] | Session: sys_test_105
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_105'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 19:29:15 | INFO     | db_accessor.relational.sqlite.implementation | Connected to SQLite database: data/sysbot_metrics.db
+2026-03-19 19:29:15 | INFO     | sysbot.monitors.metric_store | Metric store initialised: data/sysbot_metrics.db
+2026-03-19 19:29:15 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 19:29:15 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.010s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 19:29:15 | INFO     | dispatcher | Results aggregated | Session: sys_test_105 | Success: 1 | Failed: 0
+2026-03-19 19:29:15 | INFO     | dispatcher | Dispatch completed | Session: sys_test_105 | Tools: 1 | Time: 0.011s
+2026-03-19 19:29:15 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_106 | Query: Give me system health summary
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_106 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Give me system health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_106', 'user_id': 'test_user', 'query': 'Give me system health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:15 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['system_summary'] | Session: sys_test_106
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: system_summary | Context: {'user_id': 'test_user', 'session_id': 'sys_test_106'}
+2026-03-19 19:29:15 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'include_alerts': True} | Context: {'user_id': 'test_user', 'tool': 'system_summary'}
+2026-03-19 19:29:15 | INFO     | sysbot.tools.system_summary | Executing system_summary (include_alerts=True)
+2026-03-19 19:29:16 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 19:29:16 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 19:29:16 | INFO     | sysbot.tools.system_summary | System summary: score=55, status=degraded
+2026-03-19 19:29:16 | INFO     | tool.system_summary | TOOL_EXECUTION | Tool: system_summary | User: test_user | Status: SUCCESS | Args: {'include_alerts': True} | Time: 0.506s | Result: {'health_score': 55, 'health_status': 'degraded', 'cpu': {'percent': 1.1, 'status': 'normal'}, 'memory': {'percent': 71.0, 'status': 'normal'}, 'services': {'running': 0, 'stopped': 0, 'not_found': 4,...
+2026-03-19 19:29:16 | INFO     | dispatcher | Results aggregated | Session: sys_test_106 | Success: 1 | Failed: 0
+2026-03-19 19:29:16 | INFO     | dispatcher | Dispatch completed | Session: sys_test_106 | Tools: 1 | Time: 0.507s
+2026-03-19 19:29:16 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_107 | Query: Check alerts for cpu
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_107 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts for cpu | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_107', 'user_id': 'test_user', 'query': 'Check alerts for cpu...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['alert_manager'] | Session: sys_test_107
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_107'}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'check', 'component': 'cpu'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 19:29:16 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=check, component=cpu)
+2026-03-19 19:29:16 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 19:29:16 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 19:29:16 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'check', 'component': 'cpu'} | Time: 0.508s | Result: {'active_alerts': [], 'total_active': 0, 'last_check': '2026-03-19T19:29:16.781387+00:00'}
+2026-03-19 19:29:16 | INFO     | dispatcher | Results aggregated | Session: sys_test_107 | Success: 1 | Failed: 0
+2026-03-19 19:29:16 | INFO     | dispatcher | Dispatch completed | Session: sys_test_107 | Tools: 1 | Time: 0.510s
+2026-03-19 19:29:16 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_108 | Query: Show alert history
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_108 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show alert history | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_108', 'user_id': 'test_user', 'query': 'Show alert history...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:29:16 | INFO     | dispatcher | SysBot analysis: 2 tool(s) matched | Tools: ['trend_analysis', 'alert_manager'] | Session: sys_test_108
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 19:29:16 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 19:29:16 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 19:29:16 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.004s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 19:29:16 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'history'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 19:29:16 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=history, component=None)
+2026-03-19 19:29:16 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'history'} | Time: 0.001s | Result: {'history': [], 'total': 0, 'filters': {'component': None, 'severity': None, 'limit': 20}}
+2026-03-19 19:29:16 | INFO     | dispatcher | Results aggregated | Session: sys_test_108 | Success: 2 | Failed: 0
+2026-03-19 19:29:16 | INFO     | dispatcher | Dispatch completed | Session: sys_test_108 | Tools: 2 | Time: 0.007s
+2026-03-19 19:30:37 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:30:37 | INFO     | config | Configuration initialization complete
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:30:37 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:30:37 | INFO     | sysbot.dispatcher | SysBotDispatcher initialised with 8 keyword routes
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_100 | Query: What is the cpu usage right now?
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_100 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the cpu usage right now? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_100', 'user_id': 'test_user', 'query': 'What is the cpu usage right now?...... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['cpu_monitor'] | Session: sys_test_100
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: cpu_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_100'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'cpu_monitor'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.cpu_monitor | Executing cpu_monitor (detailed=False, top_n=5)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.cpu_monitor | CPU monitor result: status=normal
+2026-03-19 19:30:37 | INFO     | tool.cpu_monitor | TOOL_EXECUTION | Tool: cpu_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'top_n': 5} | Time: 0.507s | Result: {'cpu_percent': 1.5, 'cpu_count': 16, 'top_processes': [{'pid': 1, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 21, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 27, 'name': 'sh', 'cpu_percent': 0.0}, {'pi...
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_100 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_100 | Tools: 1 | Time: 0.511s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_101 | Query: Show me memory stats with details
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_101 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats with details | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_101', 'user_id': 'test_user', 'query': 'Show me memory stats with details..... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['memory_monitor'] | Session: sys_test_101
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: memory_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_101'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': True, 'include_swap': True, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'memory_monitor'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.memory_monitor | Executing memory_monitor (detailed=True, include_swap=True, top_n=5)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.memory_monitor | Memory monitor result: status=normal
+2026-03-19 19:30:37 | INFO     | tool.memory_monitor | TOOL_EXECUTION | Tool: memory_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': True, 'include_swap': True, 'top_n': 5} | Time: 0.002s | Result: {'ram': {'total_gb': 7.61, 'used_gb': 5.59, 'available_gb': 2.02, 'percent': 73.4}, 'status': 'normal', 'swap': {'total_gb': 2.0, 'used_gb': 0.0, 'percent': 0.0}, 'top_processes': [{'pid': 17471, 'nam...
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_101 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_101 | Tools: 1 | Time: 0.005s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_102 | Query: Check disk usage on all partitions
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_102 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check disk usage on all partitions | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_102', 'user_id': 'test_user', 'query': 'Check disk usage on all partitions.... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['disk_monitor'] | Session: sys_test_102
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: disk_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_102'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'all_partitions': True, 'include_io': True} | Context: {'user_id': 'test_user', 'tool': 'disk_monitor'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.disk_monitor | Executing disk_monitor (path=/, all_partitions=True, include_io=True)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.disk_monitor | Disk monitor result: 3.0% used
+2026-03-19 19:30:37 | INFO     | tool.disk_monitor | TOOL_EXECUTION | Tool: disk_monitor | User: test_user | Status: SUCCESS | Args: {'all_partitions': True, 'include_io': True} | Time: 0.001s | Result: {'usage': {'path': '/', 'total_gb': 1006.85, 'used_gb': 29.07, 'free_gb': 926.57, 'percent': 3.0}, 'partitions': [{'device': '/dev/sde', 'mountpoint': '/vscode', 'fstype': 'ext4', 'total_gb': 1006.85,...
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_102 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_102 | Tools: 1 | Time: 0.003s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_103 | Query: Show network bandwidth
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_103 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show network bandwidth | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_103', 'user_id': 'test_user', 'query': 'Show network bandwidth...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['network_monitor'] | Session: sys_test_103
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: network_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_103'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'include_connections': False} | Context: {'user_id': 'test_user', 'tool': 'network_monitor'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.network_monitor | Executing network_monitor (detailed=False, include_connections=False)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.network_monitor | Network monitor: sent=179.6MB, recv=325.5MB
+2026-03-19 19:30:37 | INFO     | tool.network_monitor | TOOL_EXECUTION | Tool: network_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'include_connections': False} | Time: 0.001s | Result: {'io': {'bytes_sent': 188307818, 'bytes_recv': 341361864, 'packets_sent': 269263, 'packets_recv': 308224, 'sent_mb': 179.6, 'recv_mb': 325.5, 'errin': 0, 'errout': 0, 'dropin': 0, 'dropout': 0}}
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_103 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_103 | Tools: 1 | Time: 0.005s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_104 | Query: Is nginx running?
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_104 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_104', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['service_monitor'] | Session: sys_test_104
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: service_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_104'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'service_name': 'nginx'} | Context: {'user_id': 'test_user', 'tool': 'service_monitor'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.service_monitor | Executing service_monitor (service_name=nginx, check_all=False)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.service_monitor | Service monitor result: {'running': 0, 'stopped': 0, 'not_found': 1}
+2026-03-19 19:30:37 | INFO     | tool.service_monitor | TOOL_EXECUTION | Tool: service_monitor | User: test_user | Status: SUCCESS | Args: {'service_name': 'nginx'} | Time: 0.002s | Result: {'services': [{'name': 'nginx', 'status': 'not_found', 'pid': None, 'uptime_seconds': 0, 'memory_mb': 0.0, 'cpu_percent': 0.0}], 'summary': {'running': 0, 'stopped': 0, 'not_found': 1}}
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_104 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_104 | Tools: 1 | Time: 0.004s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_105 | Query: Show CPU trend over last hour
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_105 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show CPU trend over last hour | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_105', 'user_id': 'test_user', 'query': 'Show CPU trend over last hour...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['trend_analysis'] | Session: sys_test_105
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_105'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 19:30:37 | INFO     | db_accessor.relational.sqlite.implementation | Connected to SQLite database: data/sysbot_metrics.db
+2026-03-19 19:30:37 | INFO     | sysbot.monitors.metric_store | Metric store initialised: data/sysbot_metrics.db (thread=MainThread)
+2026-03-19 19:30:37 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 19:30:37 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.007s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 19:30:37 | INFO     | dispatcher | Results aggregated | Session: sys_test_105 | Success: 1 | Failed: 0
+2026-03-19 19:30:37 | INFO     | dispatcher | Dispatch completed | Session: sys_test_105 | Tools: 1 | Time: 0.009s
+2026-03-19 19:30:37 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_106 | Query: Give me system health summary
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_106 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Give me system health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_106', 'user_id': 'test_user', 'query': 'Give me system health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:37 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['system_summary'] | Session: sys_test_106
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: system_summary | Context: {'user_id': 'test_user', 'session_id': 'sys_test_106'}
+2026-03-19 19:30:37 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'include_alerts': True} | Context: {'user_id': 'test_user', 'tool': 'system_summary'}
+2026-03-19 19:30:37 | INFO     | sysbot.tools.system_summary | Executing system_summary (include_alerts=True)
+2026-03-19 19:30:38 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 19:30:38 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 19:30:38 | INFO     | sysbot.tools.system_summary | System summary: score=55, status=degraded
+2026-03-19 19:30:38 | INFO     | tool.system_summary | TOOL_EXECUTION | Tool: system_summary | User: test_user | Status: SUCCESS | Args: {'include_alerts': True} | Time: 0.505s | Result: {'health_score': 55, 'health_status': 'degraded', 'cpu': {'percent': 1.6, 'status': 'normal'}, 'memory': {'percent': 73.4, 'status': 'normal'}, 'services': {'running': 0, 'stopped': 0, 'not_found': 4,...
+2026-03-19 19:30:38 | INFO     | dispatcher | Results aggregated | Session: sys_test_106 | Success: 1 | Failed: 0
+2026-03-19 19:30:38 | INFO     | dispatcher | Dispatch completed | Session: sys_test_106 | Tools: 1 | Time: 0.507s
+2026-03-19 19:30:38 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_107 | Query: Check alerts for cpu
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_107 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts for cpu | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_107', 'user_id': 'test_user', 'query': 'Check alerts for cpu...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['alert_manager'] | Session: sys_test_107
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_107'}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'check', 'component': 'cpu'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 19:30:38 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=check, component=cpu)
+2026-03-19 19:30:38 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 19:30:38 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 19:30:38 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'check', 'component': 'cpu'} | Time: 0.509s | Result: {'active_alerts': [], 'total_active': 0, 'last_check': '2026-03-19T19:30:38.674955+00:00'}
+2026-03-19 19:30:38 | INFO     | dispatcher | Results aggregated | Session: sys_test_107 | Success: 1 | Failed: 0
+2026-03-19 19:30:38 | INFO     | dispatcher | Dispatch completed | Session: sys_test_107 | Tools: 1 | Time: 0.512s
+2026-03-19 19:30:38 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_108 | Query: Show alert history
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_108 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show alert history | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_108', 'user_id': 'test_user', 'query': 'Show alert history...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:38 | INFO     | dispatcher | SysBot analysis: 2 tool(s) matched | Tools: ['trend_analysis', 'alert_manager'] | Session: sys_test_108
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 19:30:38 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 19:30:38 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 19:30:38 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.002s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 19:30:38 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'history'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 19:30:38 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=history, component=None)
+2026-03-19 19:30:38 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'history'} | Time: 0.001s | Result: {'history': [], 'total': 0, 'filters': {'component': None, 'severity': None, 'limit': 20}}
+2026-03-19 19:30:38 | INFO     | dispatcher | Results aggregated | Session: sys_test_108 | Success: 2 | Failed: 0
+2026-03-19 19:30:38 | INFO     | dispatcher | Dispatch completed | Session: sys_test_108 | Tools: 2 | Time: 0.005s
+2026-03-19 19:30:50 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:30:50 | INFO     | config | Configuration initialization complete
+2026-03-19 19:30:50 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:30:50 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:30:50 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_001 | Query: What is the CPU usage?
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_001', 'user_id': 'test_user', 'query': 'What is the CPU usage?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_001
+2026-03-19 19:30:50 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_002 | Query: Show me memory stats
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_002', 'user_id': 'test_user', 'query': 'Show me memory stats...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_002
+2026-03-19 19:30:50 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_003 | Query: Is nginx running?
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_003', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_003
+2026-03-19 19:30:50 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_004 | Query: System health summary
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_004 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: System health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_004', 'user_id': 'test_user', 'query': 'System health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_004
+2026-03-19 19:30:50 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_005 | Query: Check alerts
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_005 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_005', 'user_id': 'test_user', 'query': 'Check alerts...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:30:50 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_005
+2026-03-19 19:31:07 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:31:07 | INFO     | config | Configuration initialization complete
+2026-03-19 19:31:07 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:31:07 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:31:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_001 | Query: What is the CPU usage?
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_001', 'user_id': 'test_user', 'query': 'What is the CPU usage?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_001
+2026-03-19 19:31:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_002 | Query: Show me memory stats
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_002', 'user_id': 'test_user', 'query': 'Show me memory stats...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_002
+2026-03-19 19:31:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_003 | Query: Is nginx running?
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_003', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_003
+2026-03-19 19:31:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_004 | Query: System health summary
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_004 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: System health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_004', 'user_id': 'test_user', 'query': 'System health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_004
+2026-03-19 19:31:07 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_005 | Query: Check alerts
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_005 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_005', 'user_id': 'test_user', 'query': 'Check alerts...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:07 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_005
+2026-03-19 19:31:41 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 19:31:41 | INFO     | config | Configuration initialization complete
+2026-03-19 19:31:41 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 19:31:41 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 19:31:41 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_001 | Query: What is the CPU usage?
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_001', 'user_id': 'test_user', 'query': 'What is the CPU usage?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_001
+2026-03-19 19:31:41 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_002 | Query: Show me memory stats
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_002', 'user_id': 'test_user', 'query': 'Show me memory stats...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_002
+2026-03-19 19:31:41 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_003 | Query: Is nginx running?
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_003', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_003
+2026-03-19 19:31:41 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_004 | Query: System health summary
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_004 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: System health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_004', 'user_id': 'test_user', 'query': 'System health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_004
+2026-03-19 19:31:41 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_005 | Query: Check alerts
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_005 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_005', 'user_id': 'test_user', 'query': 'Check alerts...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 19:31:41 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_005
+2026-03-19 20:07:46 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 20:07:46 | INFO     | config | Configuration initialization complete
+2026-03-19 20:07:46 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 20:07:46 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 20:07:46 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_001 | Query: What is the CPU usage?
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the CPU usage? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_001', 'user_id': 'test_user', 'query': 'What is the CPU usage?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_001
+2026-03-19 20:07:46 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_002 | Query: Show me memory stats
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_002', 'user_id': 'test_user', 'query': 'Show me memory stats...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_002
+2026-03-19 20:07:46 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_003 | Query: Is nginx running?
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_003', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_003
+2026-03-19 20:07:46 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_004 | Query: System health summary
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_004 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: System health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_004', 'user_id': 'test_user', 'query': 'System health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_004
+2026-03-19 20:07:46 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_005 | Query: Check alerts
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_005 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_005', 'user_id': 'test_user', 'query': 'Check alerts...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:46 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: sys_test_005
+2026-03-19 20:07:58 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2026-03-19 20:07:58 | INFO     | config | Configuration initialization complete
+2026-03-19 20:07:58 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2026-03-19 20:07:58 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['alert_manager', 'cpu_monitor', 'disk_monitor', 'memory_monitor', 'network_monitor', 'service_monitor', 'system_summary', 'trend_analysis']}
+2026-03-19 20:07:58 | INFO     | sysbot.dispatcher | SysBotDispatcher initialised with 8 keyword routes
+2026-03-19 20:07:58 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_100 | Query: What is the cpu usage right now?
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_100 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the cpu usage right now? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_100', 'user_id': 'test_user', 'query': 'What is the cpu usage right now?...... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:58 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['cpu_monitor'] | Session: sys_test_100
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: cpu_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_100'}
+2026-03-19 20:07:58 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'cpu_monitor'}
+2026-03-19 20:07:58 | INFO     | sysbot.tools.cpu_monitor | Executing cpu_monitor (detailed=False, top_n=5)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.cpu_monitor | CPU monitor result: status=normal
+2026-03-19 20:07:59 | INFO     | tool.cpu_monitor | TOOL_EXECUTION | Tool: cpu_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'top_n': 5} | Time: 0.504s | Result: {'cpu_percent': 0.5, 'cpu_count': 16, 'top_processes': [{'pid': 1, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 21, 'name': 'sh', 'cpu_percent': 0.0}, {'pid': 27, 'name': 'sh', 'cpu_percent': 0.0}, {'pi...
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_100 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_100 | Tools: 1 | Time: 0.511s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_101 | Query: Show me memory stats with details
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_101 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show me memory stats with details | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_101', 'user_id': 'test_user', 'query': 'Show me memory stats with details..... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['memory_monitor'] | Session: sys_test_101
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: memory_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_101'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': True, 'include_swap': True, 'top_n': 5} | Context: {'user_id': 'test_user', 'tool': 'memory_monitor'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.memory_monitor | Executing memory_monitor (detailed=True, include_swap=True, top_n=5)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.memory_monitor | Memory monitor result: status=normal
+2026-03-19 20:07:59 | INFO     | tool.memory_monitor | TOOL_EXECUTION | Tool: memory_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': True, 'include_swap': True, 'top_n': 5} | Time: 0.004s | Result: {'ram': {'total_gb': 7.61, 'used_gb': 4.84, 'available_gb': 2.77, 'percent': 63.6}, 'status': 'normal', 'swap': {'total_gb': 2.0, 'used_gb': 0.0, 'percent': 0.0}, 'top_processes': [{'pid': 2414, 'name...
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_101 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_101 | Tools: 1 | Time: 0.008s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_102 | Query: Check disk usage on all partitions
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_102 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check disk usage on all partitions | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_102', 'user_id': 'test_user', 'query': 'Check disk usage on all partitions.... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['disk_monitor'] | Session: sys_test_102
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: disk_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_102'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'all_partitions': True, 'include_io': True} | Context: {'user_id': 'test_user', 'tool': 'disk_monitor'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.disk_monitor | Executing disk_monitor (path=/, all_partitions=True, include_io=True)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.disk_monitor | Disk monitor result: 3.1% used
+2026-03-19 20:07:59 | INFO     | tool.disk_monitor | TOOL_EXECUTION | Tool: disk_monitor | User: test_user | Status: SUCCESS | Args: {'all_partitions': True, 'include_io': True} | Time: 0.002s | Result: {'usage': {'path': '/', 'total_gb': 1006.85, 'used_gb': 29.61, 'free_gb': 926.03, 'percent': 3.1}, 'partitions': [{'device': '/dev/sde', 'mountpoint': '/vscode', 'fstype': 'ext4', 'total_gb': 1006.85,...
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_102 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_102 | Tools: 1 | Time: 0.008s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_103 | Query: Show network bandwidth
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_103 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show network bandwidth | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_103', 'user_id': 'test_user', 'query': 'Show network bandwidth...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['network_monitor'] | Session: sys_test_103
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: network_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_103'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'detailed': False, 'include_connections': False} | Context: {'user_id': 'test_user', 'tool': 'network_monitor'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.network_monitor | Executing network_monitor (detailed=False, include_connections=False)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.network_monitor | Network monitor: sent=275.3MB, recv=526.8MB
+2026-03-19 20:07:59 | INFO     | tool.network_monitor | TOOL_EXECUTION | Tool: network_monitor | User: test_user | Status: SUCCESS | Args: {'detailed': False, 'include_connections': False} | Time: 0.002s | Result: {'io': {'bytes_sent': 288642709, 'bytes_recv': 552349765, 'packets_sent': 442103, 'packets_recv': 508139, 'sent_mb': 275.3, 'recv_mb': 526.8, 'errin': 0, 'errout': 0, 'dropin': 0, 'dropout': 0}}
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_103 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_103 | Tools: 1 | Time: 0.007s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_104 | Query: Is nginx running?
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_104 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Is nginx running? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_104', 'user_id': 'test_user', 'query': 'Is nginx running?...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['service_monitor'] | Session: sys_test_104
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: service_monitor | Context: {'user_id': 'test_user', 'session_id': 'sys_test_104'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'service_name': 'nginx'} | Context: {'user_id': 'test_user', 'tool': 'service_monitor'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.service_monitor | Executing service_monitor (service_name=nginx, check_all=False)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.service_monitor | Service monitor result: {'running': 0, 'stopped': 0, 'not_found': 1}
+2026-03-19 20:07:59 | INFO     | tool.service_monitor | TOOL_EXECUTION | Tool: service_monitor | User: test_user | Status: SUCCESS | Args: {'service_name': 'nginx'} | Time: 0.004s | Result: {'services': [{'name': 'nginx', 'status': 'not_found', 'pid': None, 'uptime_seconds': 0, 'memory_mb': 0.0, 'cpu_percent': 0.0}], 'summary': {'running': 0, 'stopped': 0, 'not_found': 1}}
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_104 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_104 | Tools: 1 | Time: 0.009s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_105 | Query: Show CPU trend over last hour
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_105 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show CPU trend over last hour | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_105', 'user_id': 'test_user', 'query': 'Show CPU trend over last hour...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['trend_analysis'] | Session: sys_test_105
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_105'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 20:07:59 | INFO     | db_accessor.relational.sqlite.implementation | Connected to SQLite database: data/sysbot_metrics.db
+2026-03-19 20:07:59 | INFO     | sysbot.monitors.metric_store | Metric store initialised: data/sysbot_metrics.db (thread=MainThread)
+2026-03-19 20:07:59 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 20:07:59 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.017s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_105 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_105 | Tools: 1 | Time: 0.022s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_106 | Query: Give me system health summary
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_106 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Give me system health summary | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_106', 'user_id': 'test_user', 'query': 'Give me system health summary...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['system_summary'] | Session: sys_test_106
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: system_summary | Context: {'user_id': 'test_user', 'session_id': 'sys_test_106'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'include_alerts': True} | Context: {'user_id': 'test_user', 'tool': 'system_summary'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.system_summary | Executing system_summary (include_alerts=True)
+2026-03-19 20:07:59 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 20:07:59 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 20:07:59 | INFO     | sysbot.tools.system_summary | System summary: score=55, status=degraded
+2026-03-19 20:07:59 | INFO     | tool.system_summary | TOOL_EXECUTION | Tool: system_summary | User: test_user | Status: SUCCESS | Args: {'include_alerts': True} | Time: 0.507s | Result: {'health_score': 55, 'health_status': 'degraded', 'cpu': {'percent': 1.1, 'status': 'normal'}, 'memory': {'percent': 63.6, 'status': 'normal'}, 'services': {'running': 0, 'stopped': 0, 'not_found': 4,...
+2026-03-19 20:07:59 | INFO     | dispatcher | Results aggregated | Session: sys_test_106 | Success: 1 | Failed: 0
+2026-03-19 20:07:59 | INFO     | dispatcher | Dispatch completed | Session: sys_test_106 | Tools: 1 | Time: 0.511s
+2026-03-19 20:07:59 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_107 | Query: Check alerts for cpu
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_107 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Check alerts for cpu | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_107', 'user_id': 'test_user', 'query': 'Check alerts for cpu...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:07:59 | INFO     | dispatcher | SysBot analysis: 1 tool(s) matched | Tools: ['alert_manager'] | Session: sys_test_107
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_107'}
+2026-03-19 20:07:59 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'check', 'component': 'cpu'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 20:07:59 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=check, component=cpu)
+2026-03-19 20:08:00 | INFO     | sysbot.monitors.services | Service check: {'running': 0, 'stopped': 0, 'not_found': 4}
+2026-03-19 20:08:00 | WARNING  | sysbot.alerting.rules | Active alerts: 4
+2026-03-19 20:08:00 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'check', 'component': 'cpu'} | Time: 0.508s | Result: {'active_alerts': [], 'total_active': 0, 'last_check': '2026-03-19T20:08:00.476256+00:00'}
+2026-03-19 20:08:00 | INFO     | dispatcher | Results aggregated | Session: sys_test_107 | Success: 1 | Failed: 0
+2026-03-19 20:08:00 | INFO     | dispatcher | Dispatch completed | Session: sys_test_107 | Tools: 1 | Time: 0.512s
+2026-03-19 20:08:00 | INFO     | requests | USER_REQUEST | User: test_user | Session: sys_test_108 | Query: Show alert history
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: sys_test_108 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Show alert history | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'sys_test_108', 'user_id': 'test_user', 'query': 'Show alert history...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2026-03-19 20:08:00 | INFO     | dispatcher | SysBot analysis: 2 tool(s) matched | Tools: ['trend_analysis', 'alert_manager'] | Session: sys_test_108
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: trend_analysis | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'component': 'cpu', 'limit': 60} | Context: {'user_id': 'test_user', 'tool': 'trend_analysis'}
+2026-03-19 20:08:00 | INFO     | sysbot.tools.trend_analysis | Executing trend_analysis (component=cpu, metric=cpu_percent, limit=60)
+2026-03-19 20:08:00 | INFO     | sysbot.tools.trend_analysis | Trend: no_data (samples=0, avg=None)
+2026-03-19 20:08:00 | INFO     | tool.trend_analysis | TOOL_EXECUTION | Tool: trend_analysis | User: test_user | Status: SUCCESS | Args: {'component': 'cpu', 'limit': 60} | Time: 0.004s | Result: {'trend': {'component': 'cpu', 'metric_name': 'cpu_percent', 'samples': 0, 'min': None, 'max': None, 'avg': None, 'current': None, 'trend': 'no_data'}}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: alert_manager | Context: {'user_id': 'test_user', 'session_id': 'sys_test_108'}
+2026-03-19 20:08:00 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'action': 'history'} | Context: {'user_id': 'test_user', 'tool': 'alert_manager'}
+2026-03-19 20:08:00 | INFO     | sysbot.tools.alert_manager | Executing alert_manager (action=history, component=None)
+2026-03-19 20:08:00 | INFO     | tool.alert_manager | TOOL_EXECUTION | Tool: alert_manager | User: test_user | Status: SUCCESS | Args: {'action': 'history'} | Time: 0.001s | Result: {'history': [], 'total': 0, 'filters': {'component': None, 'severity': None, 'limit': 20}}
+2026-03-19 20:08:00 | INFO     | dispatcher | Results aggregated | Session: sys_test_108 | Success: 2 | Failed: 0
+2026-03-19 20:08:00 | INFO     | dispatcher | Dispatch completed | Session: sys_test_108 | Tools: 2 | Time: 0.009s

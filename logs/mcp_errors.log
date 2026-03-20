@@ -1,0 +1,1 @@
+2026-03-19 19:10:58 | ERROR    | dispatcher | Creating error response | Session: sys_001 | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 7)
